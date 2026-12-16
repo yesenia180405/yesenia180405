@@ -2,8 +2,8 @@
   "_comentario": "Generado por scripts/privadas.mjs. Solo recuentos: ni nombres de repos ni contenido.",
   "dias": {
     "2026-04-07": 1,
-    "2026-04-09": 11,
-    "2026-04-10": 19,
+    "2026-04-09": 7,
+    "2026-04-10": 18,
     "2026-04-13": 16,
     "2026-04-14": 4,
     "2026-04-15": 11,
@@ -99,7 +99,7 @@
     {
       "org": "Alebat-Education",
       "repos": 5,
-      "commits": 358,
+      "commits": 353,
       "prs": 106,
       "issues": 71
     }
