@@ -101,21 +101,22 @@
     "2026-12-22": 4,
     "2026-12-27": 1,
     "2026-12-28": 11,
-    "2026-12-29": 2
+    "2026-12-29": 5,
+    "2026-12-30": 2
   },
   "organizaciones": [
     {
       "org": "Alebat-Education",
       "repos": 5,
       "commits": 345,
-      "prs": 117,
-      "issues": 82
+      "prs": 119,
+      "issues": 83
     },
     {
       "org": "Jhonttt",
       "repos": 1,
       "commits": 5,
-      "prs": 5,
+      "prs": 7,
       "issues": 0
     }
   ]
